@@ -4,12 +4,15 @@ Jekyll site, built and deployed to GitHub Pages by `.github/workflows/jekyll-gh-
 
 ## Run it locally
 
+You need Ruby 3.x. On a Mac, `brew install ruby` and put it on your PATH.
+
 ```sh
+bundle config set --local path vendor/bundle
 bundle install
-bundle exec jekyll serve
+bundle exec jekyll serve --livereload
 ```
 
-Then open http://localhost:4000/willkellydotorg/.
+Then open http://localhost:4000/willkellydotorg/. Restart the server after editing `_config.yml`; Jekyll doesn't reload that file.
 
 ## Add a post
 
